@@ -19,28 +19,28 @@
 
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-6%2C630%20hrs%2027%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-6%2C643%20hrs%2037%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C238%20hrs%2024%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C251%20hrs%2027%20mins-blue?style=flat)
 
 **我是早鸟 🐤** 
 
 ```text
-🌞 早晨                     181 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.42 % 
-🌆 白天                     649 commits         ███████████░░░░░░░░░░░░░░   44.54 % 
-🌃 傍晚                     537 commits         █████████░░░░░░░░░░░░░░░░   36.86 % 
-🌙 晚上                     90 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.18 % 
+🌞 早晨                     182 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.39 % 
+🌆 白天                     656 commits         ███████████░░░░░░░░░░░░░░   44.66 % 
+🌃 傍晚                     541 commits         █████████░░░░░░░░░░░░░░░░   36.83 % 
+🌙 晚上                     90 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.13 % 
 ```
 📅 **星期三 时的我最有干劲** 
 
 ```text
-星期一                      149 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.23 % 
-星期二                      246 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.88 % 
-星期三                      339 commits         ██████░░░░░░░░░░░░░░░░░░░   23.27 % 
-星期四                      175 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.01 % 
-星期五                      226 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.51 % 
-星期六                      188 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.90 % 
-星期日                      134 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.20 % 
+星期一                      153 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.42 % 
+星期二                      254 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.29 % 
+星期三                      339 commits         ██████░░░░░░░░░░░░░░░░░░░   23.08 % 
+星期四                      175 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.91 % 
+星期五                      226 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.38 % 
+星期六                      188 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.80 % 
+星期日                      134 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.12 % 
 ```
 
 
@@ -50,51 +50,52 @@
 🕑︎ 时区: Asia/Shanghai
 
 💬 编程语言: 
-TypeScript               14 hrs 31 mins      ██████░░░░░░░░░░░░░░░░░░░   25.06 % 
-JavaScript               9 hrs 36 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.57 % 
-Markdown                 7 hrs 56 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.70 % 
-Python                   6 hrs 13 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.73 % 
-Bash                     4 hrs 30 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.79 % 
+TypeScript               17 hrs 39 mins      ███████░░░░░░░░░░░░░░░░░░   27.82 % 
+JavaScript               10 hrs 47 mins      ████░░░░░░░░░░░░░░░░░░░░░   16.98 % 
+Markdown                 8 hrs 24 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.23 % 
+Python                   5 hrs 26 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.56 % 
+Bash                     4 hrs 47 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.54 % 
 
 🔥 编辑器: 
-Claude Code              22 hrs 42 mins      ██████████░░░░░░░░░░░░░░░   39.19 % 
-Codex Vscode             14 hrs 29 mins      ██████░░░░░░░░░░░░░░░░░░░   24.99 % 
-VS Code                  10 hrs 25 mins      ████░░░░░░░░░░░░░░░░░░░░░   17.99 % 
-Cursor                   6 hrs 14 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.78 % 
-Antigravity Desktop      3 hrs 52 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.69 % 
+Claude Code              20 hrs 2 mins       ████████░░░░░░░░░░░░░░░░░   31.55 % 
+Codex Vscode             19 hrs 2 mins       ███████░░░░░░░░░░░░░░░░░░   29.97 % 
+VS Code                  11 hrs 9 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.57 % 
+Cursor                   8 hrs 27 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.32 % 
+Antigravity Desktop      4 hrs 33 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.17 % 
 
 💻 操作系统: 
-Mac                      38 hrs 35 mins      █████████████████░░░░░░░░   66.58 % 
-Windows                  19 hrs 22 mins      ████████░░░░░░░░░░░░░░░░░   33.42 % 
+Mac                      45 hrs 34 mins      ██████████████████░░░░░░░   71.75 % 
+Windows                  17 hrs 56 mins      ███████░░░░░░░░░░░░░░░░░░   28.25 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 54 hrs 33 mins (94.15%)
+⏱ AI Coding Time: 59 hrs 51 mins (94.25%)
 
-✍️ 32,184 lines written by AI, 937 lines written by hand (97.17% AI-written)
+✍️ 37,096 lines written by AI, 814 lines written by hand (97.85% AI-written)
 
-🔤 287,460,465 Input Tokens, 6,404,851 Output Tokens
+🔤 286,562,786 Input Tokens, 8,942,239 Output Tokens
 
-💵 $1905.30 Estimated AI Cost This Week
+💵 $2128.05 Estimated AI Cost This Week
 
-🧠 201 AI Sessions, 651 AI Prompts
+🧠 234 AI Sessions, 736 AI Prompts
 
-Opus                     22,073 lines        █████████████████░░░░░░░░   67.25 % 
-GPT                      9,467 lines         ███████░░░░░░░░░░░░░░░░░░   28.84 % 
-Vscode                   1,281 lines         █░░░░░░░░░░░░░░░░░░░░░░░░   03.90 % 
+Opus                     20,798 lines        ██████████████░░░░░░░░░░░   54.95 % 
+GPT                      15,866 lines        ██████████░░░░░░░░░░░░░░░   41.92 % 
+Vscode                   1,182 lines         █░░░░░░░░░░░░░░░░░░░░░░░░   03.12 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Cursor                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 97.17% of written lines came from AI
-📄 Detailed Prompter — average 920 characters per prompt
+🤖 AI-Driven — 97.85% of written lines came from AI
+📄 Detailed Prompter — average 973 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
-🚀 High AI Trust — 4.03% of changed lines were hand-edited
+🚀 High AI Trust — 3.21% of changed lines were hand-edited
 ```
 
 
- Last Updated on 07/12/2026 07:47:44 UTC
+ Last Updated on 08/12/2026 10:47:49 UTC
 <!--END_SECTION:waka-->
 
 
