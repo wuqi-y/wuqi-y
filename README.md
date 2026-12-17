@@ -19,9 +19,9 @@
 
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-6%2C709%20hrs%2039%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-6%2C716%20hrs%2030%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C322%20hrs%2051%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C330%20hrs%2024%20mins-blue?style=flat)
 
 **我是早鸟 🐤** 
 
@@ -50,52 +50,52 @@
 🕑︎ 时区: Asia/Shanghai
 
 💬 编程语言: 
-Markdown                 14 hrs 31 mins      ██████░░░░░░░░░░░░░░░░░░░   23.31 % 
-Other                    8 hrs 47 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.10 % 
-Vue                      7 hrs 6 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.40 % 
-JavaScript               6 hrs 16 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.07 % 
-JSON                     6 hrs 7 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.83 % 
+Markdown                 12 hrs 53 mins      █████░░░░░░░░░░░░░░░░░░░░   21.86 % 
+Vue                      9 hrs 56 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.87 % 
+Other                    9 hrs 14 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.68 % 
+JavaScript               5 hrs 57 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.12 % 
+Python                   3 hrs 54 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.62 % 
 
 🔥 编辑器: 
-VS Code                  27 hrs 54 mins      ███████████░░░░░░░░░░░░░░   44.80 % 
-Codex Vscode             14 hrs 44 mins      ██████░░░░░░░░░░░░░░░░░░░   23.67 % 
-Claude Code              10 hrs 7 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.24 % 
-Cursor                   7 hrs 25 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.90 % 
-Antigravity Desktop      1 hr 51 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.98 % 
+VS Code                  29 hrs 37 mins      █████████████░░░░░░░░░░░░   50.23 % 
+Codex Vscode             13 hrs 59 mins      ██████░░░░░░░░░░░░░░░░░░░   23.72 % 
+Cursor                   6 hrs 55 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.75 % 
+Claude Code              6 hrs 17 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.66 % 
+Antigravity Desktop      1 hr 45 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.99 % 
 
 💻 操作系统: 
-Windows                  35 hrs 8 mins       ██████████████░░░░░░░░░░░   56.40 % 
-Mac                      27 hrs 9 mins       ███████████░░░░░░░░░░░░░░   43.60 % 
+Windows                  35 hrs 34 mins      ███████████████░░░░░░░░░░   60.33 % 
+Mac                      23 hrs 23 mins      ██████████░░░░░░░░░░░░░░░   39.67 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 59 hrs 21 mins (95.27%)
+⏱ AI Coding Time: 55 hrs 37 mins (94.32%)
 
-✍️ 8,270 lines written by AI, 3,528 lines written by hand (70.1% AI-written)
+✍️ 5,056 lines written by AI, 3,900 lines written by hand (56.45% AI-written)
 
-🔤 113,952,092 Input Tokens, 4,421,388 Output Tokens
+🔤 87,387,701 Input Tokens, 3,850,667 Output Tokens
 
-💵 $1368.56 Estimated AI Cost This Week
+💵 $1171.06 Estimated AI Cost This Week
 
-🧠 220 AI Sessions, 1053 AI Prompts
+🧠 190 AI Sessions, 988 AI Prompts
 
-GPT                      4,628 lines         █████████████░░░░░░░░░░░░   53.26 % 
-GLM                      2,335 lines         ███████░░░░░░░░░░░░░░░░░░   26.87 % 
-Opus                     1,541 lines         ████░░░░░░░░░░░░░░░░░░░░░   17.73 % 
-Vscode                   186 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   02.14 % 
+GPT                      4,365 lines         ████████████████████░░░░░   79.64 % 
+GLM                      1,087 lines         █████░░░░░░░░░░░░░░░░░░░░   19.83 % 
+Vscode                   29 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.53 % 
+Opus                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 70.1% of written lines came from AI
-📄 Detailed Prompter — average 928 characters per prompt
+⚖️ Balanced with AI — 56.45% of written lines came from AI
+📄 Detailed Prompter — average 906 characters per prompt
 🔁 Iterative Prompter — average 5 prompts per session
-🚀 High AI Trust — 44.11% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 56.02% of changed lines were hand-edited
 ```
 
 
- Last Updated on 16/12/2026 11:42:10 UTC
+ Last Updated on 17/12/2026 05:37:33 UTC
 <!--END_SECTION:waka-->
 
 
