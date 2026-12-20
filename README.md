@@ -21,7 +21,7 @@
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-6%2C722%20hrs%2019%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C338%20hrs%2035%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C341%20hrs%2040%20mins-blue?style=flat)
 
 **我是早鸟 🐤** 
 
@@ -50,50 +50,51 @@
 🕑︎ 时区: Asia/Shanghai
 
 💬 编程语言: 
-Markdown                 12 hrs 27 mins      ██████░░░░░░░░░░░░░░░░░░░   23.75 % 
-Other                    11 hrs 12 mins      █████░░░░░░░░░░░░░░░░░░░░   21.39 % 
-Vue                      9 hrs 30 mins       █████░░░░░░░░░░░░░░░░░░░░   18.14 % 
-TypeScript               4 hrs 31 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.64 % 
-JavaScript               3 hrs 54 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.47 % 
+Markdown                 11 hrs 33 mins      ███████░░░░░░░░░░░░░░░░░░   26.09 % 
+Other                    10 hrs 22 mins      ██████░░░░░░░░░░░░░░░░░░░   23.44 % 
+Vue                      7 hrs 48 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.62 % 
+TypeScript               3 hrs 50 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.67 % 
+JavaScript               3 hrs 10 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.16 % 
 
 🔥 编辑器: 
-VS Code                  27 hrs 51 mins      █████████████░░░░░░░░░░░░   53.14 % 
-Codex Vscode             13 hrs 34 mins      ██████░░░░░░░░░░░░░░░░░░░   25.89 % 
-Cursor                   5 hrs 25 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.35 % 
-Antigravity Desktop      2 hrs 27 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.69 % 
-Claude Code              1 hr 30 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.88 % 
+VS Code                  20 hrs              ███████████░░░░░░░░░░░░░░   45.16 % 
+Codex Vscode             12 hrs 14 mins      ███████░░░░░░░░░░░░░░░░░░   27.64 % 
+Cursor                   4 hrs 16 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.64 % 
+Antigravity Desktop      2 hrs 57 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.67 % 
+Windows                  2 hrs 7 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.80 % 
 
 💻 操作系统: 
-Windows                  30 hrs 7 mins       ██████████████░░░░░░░░░░░   57.45 % 
-Mac                      22 hrs 18 mins      ███████████░░░░░░░░░░░░░░   42.55 % 
+Windows                  24 hrs 56 mins      ██████████████░░░░░░░░░░░   56.31 % 
+Mac                      19 hrs 21 mins      ███████████░░░░░░░░░░░░░░   43.69 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 48 hrs 47 mins (93.05%)
+⏱ AI Coding Time: 41 hrs 20 mins (93.34%)
 
-✍️ 1,463 lines written by AI, 3,820 lines written by hand (27.69% AI-written)
+✍️ 1,066 lines written by AI, 3,818 lines written by hand (21.83% AI-written)
 
-🔤 69,016,769 Input Tokens, 3,109,879 Output Tokens
+🔤 47,268,266 Input Tokens, 2,312,354 Output Tokens
 
-💵 $860.00 Estimated AI Cost This Week
+💵 $602.93 Estimated AI Cost This Week
 
-🧠 179 AI Sessions, 991 AI Prompts
+🧠 146 AI Sessions, 806 AI Prompts
 
-GPT                      1,539 lines         █████████████████████████   100.00 % 
+GPT                      1,120 lines         █████████████████████████   100.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Qwen                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Opus                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 27.69% of written lines came from AI
-📝 Concise Prompter — average 296 characters per prompt
+🧑‍💻 Mostly Hands-On — 21.83% of written lines came from AI
+📝 Concise Prompter — average 277 characters per prompt
 🔁 Iterative Prompter — average 6 prompts per session
-🔍 Hands-On Reviewer — 81.29% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 85.55% of changed lines were hand-edited
 ```
 
 
- Last Updated on 19/12/2026 04:55:54 UTC
+ Last Updated on 20/12/2026 04:44:48 UTC
 <!--END_SECTION:waka-->
 
 
