@@ -19,9 +19,9 @@
 
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-6%2C722%20hrs%2019%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-6%2C725%20hrs%2047%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C341%20hrs%2040%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C351%20hrs%209%20mins-blue?style=flat)
 
 **我是早鸟 🐤** 
 
@@ -50,50 +50,51 @@
 🕑︎ 时区: Asia/Shanghai
 
 💬 编程语言: 
-Other                    14 hrs 36 mins      ████████░░░░░░░░░░░░░░░░░   30.66 % 
-Markdown                 10 hrs 52 mins      ██████░░░░░░░░░░░░░░░░░░░   22.83 % 
-Vue                      7 hrs 18 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.33 % 
-TypeScript               3 hrs 50 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.06 % 
-JavaScript               3 hrs 7 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.55 % 
+Other                    23 hrs 11 mins      ████████████░░░░░░░░░░░░░   47.42 % 
+Markdown                 9 hrs 1 min         █████░░░░░░░░░░░░░░░░░░░░   18.46 % 
+TypeScript               4 hrs 18 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.80 % 
+Vue                      3 hrs 34 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.32 % 
+JavaScript               3 hrs 6 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.37 % 
 
 🔥 编辑器: 
-VS Code                  17 hrs 50 mins      █████████░░░░░░░░░░░░░░░░   37.45 % 
-Codex Vscode             15 hrs 58 mins      ████████░░░░░░░░░░░░░░░░░   33.54 % 
-Antigravity Desktop      4 hrs 30 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.48 % 
-Cursor                   4 hrs 16 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.96 % 
-Windows                  2 hrs 7 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.46 % 
+Codex Vscode             20 hrs 54 mins      ███████████░░░░░░░░░░░░░░   42.75 % 
+VS Code                  8 hrs 44 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.89 % 
+Antigravity Desktop      4 hrs 41 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.60 % 
+Windows                  4 hrs 38 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.49 % 
+Cursor                   3 hrs 39 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.49 % 
 
 💻 操作系统: 
-Windows                  28 hrs 12 mins      ███████████████░░░░░░░░░░   59.22 % 
-Mac                      19 hrs 25 mins      ██████████░░░░░░░░░░░░░░░   40.78 % 
+Windows                  27 hrs 42 mins      ██████████████░░░░░░░░░░░   56.64 % 
+Mac                      21 hrs 12 mins      ███████████░░░░░░░░░░░░░░   43.36 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 44 hrs 36 mins (93.67%)
+⏱ AI Coding Time: 43 hrs 32 mins (89.0%)
 
-✍️ 1,066 lines written by AI, 3,611 lines written by hand (22.79% AI-written)
+✍️ 749 lines written by AI, 721 lines written by hand (50.95% AI-written)
 
-🔤 45,891,545 Input Tokens, 2,217,271 Output Tokens
+🔤 39,152,638 Input Tokens, 2,494,600 Output Tokens
 
-💵 $587.94 Estimated AI Cost This Week
+💵 $536.96 Estimated AI Cost This Week
 
-🧠 159 AI Sessions, 972 AI Prompts
+🧠 184 AI Sessions, 981 AI Prompts
 
-GPT                      1,120 lines         █████████████████████████   100.00 % 
+GPT                      819 lines           █████████████████████████   100.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Codex-Vscode             0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Opus                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 22.79% of written lines came from AI
-📝 Concise Prompter — average 255 characters per prompt
-🔁 Iterative Prompter — average 6 prompts per session
-🔍 Hands-On Reviewer — 84.59% of changed lines were hand-edited
+⚖️ Balanced with AI — 50.95% of written lines came from AI
+📝 Concise Prompter — average 321 characters per prompt
+🔁 Iterative Prompter — average 5 prompts per session
+🔍 Hands-On Reviewer — 57.76% of changed lines were hand-edited
 ```
 
 
- Last Updated on 21/12/2026 05:14:02 UTC
+ Last Updated on 22/12/2026 06:30:41 UTC
 <!--END_SECTION:waka-->
 
 
