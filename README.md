@@ -19,27 +19,27 @@
 
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-6%2C728%20hrs%2026%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-6%2C729%20hrs%2011%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C358%20hrs%2016%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C360%20hrs%2027%20mins-blue?style=flat)
 
 **我是早鸟 🐤** 
 
 ```text
 🌞 早晨                     234 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.81 % 
-🌆 白天                     774 commits         ███████████░░░░░░░░░░░░░░   45.69 % 
-🌃 傍晚                     593 commits         █████████░░░░░░░░░░░░░░░░   35.01 % 
+🌆 白天                     775 commits         ███████████░░░░░░░░░░░░░░   45.72 % 
+🌃 傍晚                     593 commits         █████████░░░░░░░░░░░░░░░░   34.99 % 
 🌙 晚上                     93 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.49 % 
 ```
 📅 **星期三 时的我最有干劲** 
 
 ```text
-星期一                      179 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.57 % 
-星期二                      296 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.47 % 
-星期三                      376 commits         ██████░░░░░░░░░░░░░░░░░░░   22.20 % 
-星期四                      199 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.75 % 
-星期五                      282 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.65 % 
-星期六                      218 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.87 % 
+星期一                      179 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.56 % 
+星期二                      296 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.46 % 
+星期三                      377 commits         ██████░░░░░░░░░░░░░░░░░░░   22.24 % 
+星期四                      199 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.74 % 
+星期五                      282 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.64 % 
+星期六                      218 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.86 % 
 星期日                      144 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.50 % 
 ```
 
@@ -50,52 +50,52 @@
 🕑︎ 时区: Asia/Shanghai
 
 💬 编程语言: 
-Other                    30 hrs 6 mins       ███████████████░░░░░░░░░░   61.38 % 
-Markdown                 6 hrs 10 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.58 % 
-TypeScript               4 hrs 2 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.25 % 
-Vue                      3 hrs 3 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.22 % 
-Bash                     2 hrs 17 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.67 % 
+Other                    35 hrs 17 mins      ██████████████████░░░░░░░   73.30 % 
+Markdown                 5 hrs 7 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.63 % 
+TypeScript               3 hrs 46 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.83 % 
+Python                   1 hr 35 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.29 % 
+Bash                     44 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.54 % 
 
 🔥 编辑器: 
-Codex Vscode             20 hrs 37 mins      ███████████░░░░░░░░░░░░░░   42.04 % 
-Antigravity Desktop      5 hrs 28 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.17 % 
-Windows                  4 hrs 38 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.46 % 
-VS Code                  4 hrs 4 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.31 % 
-Antigravity              3 hrs 40 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.48 % 
+Codex Vscode             19 hrs 17 mins      ██████████░░░░░░░░░░░░░░░   40.06 % 
+Antigravity Desktop      5 hrs 13 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.84 % 
+Windows                  4 hrs 38 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.64 % 
+ChatGPT                  4 hrs 37 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.61 % 
+iTerm2                   3 hrs 41 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.68 % 
 
 💻 操作系统: 
-Windows                  26 hrs 47 mins      ██████████████░░░░░░░░░░░   54.62 % 
-Mac                      22 hrs 15 mins      ███████████░░░░░░░░░░░░░░   45.38 % 
+Mac                      24 hrs 26 mins      █████████████░░░░░░░░░░░░   50.74 % 
+Windows                  23 hrs 43 mins      ████████████░░░░░░░░░░░░░   49.26 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 40 hrs 51 mins (83.3%)
+⏱ AI Coding Time: 35 hrs 29 mins (73.7%)
 
-✍️ 574 lines written by AI, 486 lines written by hand (54.15% AI-written)
+✍️ 515 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 32,242,169 Input Tokens, 2,508,068 Output Tokens
+🔤 29,256,004 Input Tokens, 2,315,309 Output Tokens
 
-💵 $465.13 Estimated AI Cost This Week
+💵 $426.28 Estimated AI Cost This Week
 
-🧠 207 AI Sessions, 985 AI Prompts
+🧠 184 AI Sessions, 914 AI Prompts
 
-GPT                      642 lines           █████████████████████████   100.00 % 
+GPT                      564 lines           █████████████████████████   100.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Opus                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Fable                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Codex-Vscode             0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-⚖️ Balanced with AI — 54.15% of written lines came from AI
-📝 Concise Prompter — average 352 characters per prompt
+🤖 AI-Driven — 100.0% of written lines came from AI
+📝 Concise Prompter — average 354 characters per prompt
 🔁 Iterative Prompter — average 5 prompts per session
-🔍 Hands-On Reviewer — 57.11% of changed lines were hand-edited
+🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 23/12/2026 05:49:22 UTC
+ Last Updated on 24/12/2026 05:52:12 UTC
 <!--END_SECTION:waka-->
 
 
