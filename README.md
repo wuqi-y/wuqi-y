@@ -50,51 +50,51 @@
 🕑︎ 时区: Asia/Shanghai
 
 💬 编程语言: 
-Other                    19 hrs 51 mins      ████████░░░░░░░░░░░░░░░░░   31.39 % 
-TypeScript               16 hrs 11 mins      ██████░░░░░░░░░░░░░░░░░░░   25.59 % 
-Python                   10 hrs 7 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.00 % 
-SCSS                     3 hrs 16 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.16 % 
-Vue                      2 hrs 51 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.51 % 
+Other                    17 hrs 9 mins       ████████░░░░░░░░░░░░░░░░░   30.13 % 
+TypeScript               13 hrs 47 mins      ██████░░░░░░░░░░░░░░░░░░░   24.22 % 
+Python                   9 hrs 36 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.86 % 
+SCSS                     3 hrs 16 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.74 % 
+JSON                     2 hrs 36 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.58 % 
 
 🔥 编辑器: 
-Codex Vscode             51 hrs 59 mins      █████████████████████░░░░   82.14 % 
-ChatGPT                  5 hrs 32 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.75 % 
-Winc                     4 hrs 42 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.45 % 
-Claude Code              54 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.45 % 
-VS Code                  7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.20 % 
+Codex Vscode             47 hrs 17 mins      █████████████████████░░░░   83.03 % 
+Winc                     4 hrs 27 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.84 % 
+ChatGPT                  4 hrs 9 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.30 % 
+Claude Code              54 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.61 % 
+VS Code                  7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.22 % 
 
 💻 操作系统: 
-Windows                  32 hrs 19 mins      █████████████░░░░░░░░░░░░   51.06 % 
-Mac                      30 hrs 58 mins      ████████████░░░░░░░░░░░░░   48.94 % 
+Windows                  30 hrs 35 mins      █████████████░░░░░░░░░░░░   53.70 % 
+Mac                      26 hrs 22 mins      ████████████░░░░░░░░░░░░░   46.30 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 56 hrs 35 mins (89.42%)
+⏱ AI Coding Time: 51 hrs 23 mins (90.2%)
 
-✍️ 9,654 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 9,564 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 84,160,030 Input Tokens, 4,627,196 Output Tokens
+🔤 80,576,752 Input Tokens, 4,387,495 Output Tokens
 
-💵 $1028.71 Estimated AI Cost This Week
+💵 $977.17 Estimated AI Cost This Week
 
-🧠 188 AI Sessions, 696 AI Prompts
+🧠 171 AI Sessions, 625 AI Prompts
 
-GPT                      9,055 lines         ██████████████████████░░░   86.57 % 
-Opus                     1,065 lines         ███░░░░░░░░░░░░░░░░░░░░░░   10.18 % 
-Codex-Vscode             268 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   02.56 % 
-Vscode                   72 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.69 % 
+GPT                      8,951 lines         ██████████████████████░░░   86.43 % 
+Opus                     1,065 lines         ███░░░░░░░░░░░░░░░░░░░░░░   10.28 % 
+Codex-Vscode             268 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   02.59 % 
+Vscode                   72 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.70 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📝 Concise Prompter — average 472 characters per prompt
+📝 Concise Prompter — average 488 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 0.54% of changed lines were hand-edited
+🚀 High AI Trust — 0.55% of changed lines were hand-edited
 ```
 
 
- Last Updated on 01/01/2027 06:29:44 UTC
+ Last Updated on 02/01/2027 05:52:29 UTC
 <!--END_SECTION:waka-->
 
 
